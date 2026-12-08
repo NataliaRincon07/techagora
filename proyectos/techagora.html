@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHAGORA · Proyecto · TECHAGORA</title>
+  <meta name="description" content="Cómo se hizo el sitio de TECHAGORA: identidad, textos y código desde cero con HTML, CSS y JavaScript.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO (enlaces hacia la página principal) ========== -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="../index.html" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
+        <img src="../img/techagora-logo-horizontal.svg" alt="TECHAGORA" width="190" height="55">
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="../index.html#sobre">Sobre TECHAGORA</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#portafolio">Portafolio</a>
+        <a href="../index.html#como-trabajo">Cómo trabajo</a>
+        <a href="../index.html#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== CABECERA DEL PROYECTO ========== -->
+    <section class="proyecto-cabecera">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta">
+          <a href="../index.html">Inicio</a> / <a href="../index.html#portafolio">Portafolio</a> / TECHAGORA
+        </nav>
+
+        <div class="proyecto-cabecera__grid">
+          <div>
+            <span class="insignia insignia--azul">Marca propia</span>
+            <h1>TECHAGORA</h1>
+            <p class="proyecto-cabecera__sub">Sitio web e identidad de marca</p>
+            <p class="frase">Tecnología que piensa en las personas.</p>
+            <p>
+              El sitio que estás viendo. La identidad, los textos y el código se hicieron desde cero,
+              sin plantillas ni constructores de páginas.
+            </p>
+            <dl class="datos">
+              <div><dt>Tipo</dt><dd>Sitio web e identidad</dd></div>
+              <div><dt>Hecho con</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Publicado en</dt><dd>GitHub Pages</dd></div>
+            </dl>
+          </div>
+          <img class="proyecto-cabecera__portada" src="../img/proyectos/techagora/inicio.jpg" alt="Página de inicio del sitio TECHAGORA">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EL RETO ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">El reto</p>
+        <h2>Contar el presente sin perder de vista el futuro</h2>
+        <div class="bloque">
+          <p>
+            TECHAGORA empieza ofreciendo sitios web para negocios, colegios y docentes, pero quiere
+            crecer hacia soluciones de filosofía y tecnología para organizaciones. El sitio tenía que
+            mostrar las dos cosas como un mismo camino, sin que parecieran dos marcas distintas.
+          </p>
+          <p>
+            También tenía que ser la primera prueba de lo que ofrece: un sitio claro, rápido y
+            hecho a mano, que cualquiera pueda revisar por dentro.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCESO ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo se hizo</p>
+        <h2>Del texto al código</h2>
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>1. Contenido</h3>
+            <p>Primero los textos: el lema, el propósito, los servicios y la forma de trabajar. El diseño se construyó alrededor de lo que había que decir.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>2. Identidad</h3>
+            <p>Los logos se redibujaron en vector, con la ortografía corregida, una versión para fondos oscuros y un ícono simplificado para la pestaña del navegador.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>3. Construcción</h3>
+            <p>HTML, CSS y JavaScript escritos y comentados a mano, con una página principal y una página propia para cada proyecto.</p>
+          </article>
+        </div>
+
+        <figure class="figura-ancha aparecer">
+          <img src="../img/proyectos/techagora/identidad.jpg" alt="Guía de identidad de TECHAGORA: logos, colores y tipografía" loading="lazy">
+          <figcaption>Guía de identidad: logo principal y versión oscura, sello, favicon, cinco colores y tres tipografías.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== LO QUE INCLUYE ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Lo que incluye</p>
+        <h2>Detalles que no se ven a primera vista</h2>
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>Diseño adaptable</h3>
+            <p>Se ajusta a computador, tableta y celular, con menú desplegable en pantallas pequeñas.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Formulario sin servidor</h3>
+            <p>Los mensajes llegan directo al correo y la confirmación aparece sin recargar la página.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Visor de imágenes</h3>
+            <p>Las capturas se amplían con un clic y se recorren con flechas o con el teclado.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Animaciones con medida</h3>
+            <p>Los contenidos aparecen al bajar y el menú marca la sección actual. Si el equipo pide menos movimiento, las animaciones se apagan.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Accesibilidad</h3>
+            <p>Textos alternativos en las imágenes, foco visible al navegar con teclado y etiquetas para lectores de pantalla.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Liviano y rápido</h3>
+            <p>Sin librerías externas: logos en SVG, imágenes optimizadas y carga diferida de las capturas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALERÍA ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Así se ve</p>
+        <h2>Recorrido por el sitio</h2>
+        <p class="intro">Haz clic en una imagen para verla en grande.</p>
+
+        <div class="galeria galeria--destacada">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/inicio.jpg" alt="Inicio del sitio TECHAGORA" loading="lazy"></button>
+            <figcaption>Inicio: lema, presentación y el sello de la marca.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/sobre.jpg" alt="Sección Sobre TECHAGORA" loading="lazy"></button>
+            <figcaption>Sobre TECHAGORA: la idea del ágora y lo que guía el trabajo.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/servicios.jpg" alt="Sección de servicios" loading="lazy"></button>
+            <figcaption>Servicios de hoy y SOMAF como próximo paso.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/portafolio.jpg" alt="Sección de portafolio" loading="lazy"></button>
+            <figcaption>Portafolio con tarjetas que llevan a cada proyecto.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/como-trabajo.jpg" alt="Sección Cómo trabajo" loading="lazy"></button>
+            <figcaption>Cómo trabajo: cinco pasos, de la conversación al acompañamiento.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/contacto.jpg" alt="Sección de contacto con formulario" loading="lazy"></button>
+            <figcaption>Contacto con formulario que llega al correo.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/pagina-proyecto.jpg" alt="Página de un proyecto" loading="lazy"></button>
+            <figcaption>Cada proyecto tiene su propia página.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/visor.jpg" alt="Visor de imágenes abierto" loading="lazy"></button>
+            <figcaption>Visor para ampliar las capturas.</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="subtitulo">En el celular</h3>
+        <div class="galeria galeria--movil">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/movil.jpg" alt="Inicio en el celular" loading="lazy"></button>
+            <figcaption>Inicio en el celular.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/techagora/movil-menu.jpg" alt="Menú abierto en el celular" loading="lazy"></button>
+            <figcaption>Menú desplegable.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TECNOLOGÍAS ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo está hecho</p>
+        <h2>Tecnologías</h2>
+        <div class="tecnologias">
+          <div class="tecnologia aparecer">
+            <h3>HTML</h3>
+            <p>Estructura semántica: encabezado, secciones, artículos, formularios y navegación.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>CSS</h3>
+            <p>Variables de color, Grid y Flexbox, diseño adaptable y animaciones.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>JavaScript</h3>
+            <p>Menú, animaciones al bajar, envío del formulario con <em>fetch</em> y visor de imágenes.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>Herramientas</h3>
+            <p>VS Code, Git y GitHub, GitHub Pages, Google Fonts y FormSubmit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CIERRE ========== -->
+    <section class="seccion seccion--clara cierre">
+      <div class="contenedor">
+        <h2>¿Quieres un sitio así para tu proyecto?</h2>
+        <p>Conversemos sobre tu idea y lo construimos a tu medida.</p>
+        <div class="inicio__botones">
+          <a href="../index.html#contacto" class="boton">Cuéntame tu proyecto</a>
+          <a href="../index.html#portafolio" class="boton boton--borde">Volver al portafolio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="../img/techagora-logo-horizontal-blanco.svg" alt="TECHAGORA" width="170" height="49"><span class="pie__autora">Natalia Rincón</span>
+      <p>© <span id="anio">2026</span> TECHAGORA · Tecnología que piensa en las personas · Zipaquirá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

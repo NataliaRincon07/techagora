@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOMAF · Proyecto · TECHAGORA</title>
+  <meta name="description" content="SOMAF: gestión del mantenimiento con una mirada humana. Aplicación web en desarrollo con ASP.NET Core, SQL Server y JavaScript.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO (enlaces hacia la página principal) ========== -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="../index.html" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
+        <img src="../img/techagora-logo-horizontal.svg" alt="TECHAGORA" width="190" height="55">
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="../index.html#sobre">Sobre TECHAGORA</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#portafolio">Portafolio</a>
+        <a href="../index.html#como-trabajo">Cómo trabajo</a>
+        <a href="../index.html#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== CABECERA DEL PROYECTO ========== -->
+    <section class="proyecto-cabecera">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta">
+          <a href="../index.html">Inicio</a> / <a href="../index.html#portafolio">Portafolio</a> / SOMAF
+        </nav>
+
+        <div class="proyecto-cabecera__grid">
+          <div>
+            <span class="insignia insignia--verde">En desarrollo</span>
+            <h1>SOMAF</h1>
+            <p class="proyecto-cabecera__sub">Sistema Organizacional de Mantenimiento y Análisis Filosófico</p>
+            <p class="frase frase--clara">Gestión del mantenimiento con una mirada humana.</p>
+            <p>
+              Una aplicación web para que las organizaciones gestionen sus solicitudes y órdenes de
+              mantenimiento, y reflexionen sobre cómo trabajan sus equipos.
+            </p>
+            <dl class="datos">
+              <div><dt>Tipo</dt><dd>Aplicación web</dd></div>
+              <div><dt>Estado</dt><dd>En desarrollo</dd></div>
+              <div><dt>Mi rol</dt><dd>Diseño, desarrollo y pruebas</dd></div>
+            </dl>
+          </div>
+          <img class="proyecto-cabecera__portada" src="../img/proyectos/somaf/dashboard.jpg" alt="Tablero principal de SOMAF con el índice de clima humano">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LA IDEA ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">La idea</p>
+        <h2>Cuidar las cosas y a quienes las cuidan</h2>
+        <div class="bloque">
+          <p>
+            En muchas organizaciones el mantenimiento se mira solo como equipos que se dañan y se
+            reparan. SOMAF une dos miradas en un mismo sistema: la gestión ordenada del mantenimiento
+            (activos, solicitudes, órdenes de trabajo y costos) y el bienestar de las personas que
+            hacen posible ese trabajo.
+          </p>
+          <p>
+            Para lo segundo, SOMAF aplica encuestas construidas desde la filosofía, con dimensiones
+            como la ética, la justicia, la equidad, la responsabilidad y la ética del cuidado. Las
+            respuestas son anónimas y se convierten en un <strong>índice de clima humano</strong>
+            que los directivos pueden consultar por área y comparar con los datos del mantenimiento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MÓDULOS ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Qué hace</p>
+        <h2>Seis módulos que trabajan juntos</h2>
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>Seguridad y acceso</h3>
+            <p>Inicio de sesión por roles, bloqueo tras intentos fallidos, recuperación de contraseña con código al correo y licencias por plan.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Usuarios, roles y permisos</h3>
+            <p>Técnicos internos y externos, carga masiva por CSV, matriz de permisos por rol y papelera con restauración.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Inventario y mantenimiento</h3>
+            <p>Activos por área, solicitudes, órdenes de trabajo con evidencias y costos, línea de tiempo, planes preventivos y exportación a Excel.</p>
+          </article>
+          <article class="modulo modulo--verde aparecer">
+            <h3>Bienestar filosófico</h3>
+            <p>Encuestas anónimas por dimensiones, clasificación automática, resultados personales con recomendaciones y contenido reflexivo.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Análisis y reportes</h3>
+            <p>Índice de clima humano, tendencias y alertas, mapa de calor por área, informes en PDF y Excel y comparación entre periodos.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Notificaciones y administración</h3>
+            <p>Centro de notificaciones, avisos por correo, parámetros del sistema y auditoría de todas las operaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALERÍA ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Así se ve</p>
+        <h2>Recorrido por SOMAF</h2>
+        <p class="intro">Haz clic en una imagen para verla en grande.</p>
+
+        <div class="galeria galeria--destacada">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/cultura-organizacional.jpg" alt="Página Cultura Organizacional" loading="lazy"></button>
+            <figcaption>Cultura Organizacional: índice de clima humano y resultado por dimensión.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/mapa-de-calor.jpg" alt="Mapa de calor por área y dimensión" loading="lazy"></button>
+            <figcaption>Mapa de calor por área, que oculta las áreas con menos de tres participantes para proteger el anonimato.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/perfil-filosofico.jpg" alt="Gráfico de radar del perfil organizacional" loading="lazy"></button>
+            <figcaption>Perfil organizacional por categoría filosófica.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/mantenimiento-y-clima.jpg" alt="Tabla de mantenimiento y clima humano por área" loading="lazy"></button>
+            <figcaption>Reporte estratégico: mantenimiento frente a clima humano en cada área.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/linea-de-tiempo.jpg" alt="Línea de tiempo de una solicitud" loading="lazy"></button>
+            <figcaption>Línea de tiempo de una solicitud, desde su registro hasta la orden finalizada.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/inventario-activo.jpg" alt="Detalle de un activo en el inventario" loading="lazy"></button>
+            <figcaption>Inventario con el historial y los costos de cada activo.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/matriz-permisos.jpg" alt="Matriz de roles y permisos" loading="lazy"></button>
+            <figcaption>Matriz de roles y permisos.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/informe-pdf.jpg" alt="Informe de cultura organizacional en PDF" loading="lazy"></button>
+            <figcaption>Informe de cultura organizacional descargable en PDF.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/responsive.jpg" alt="SOMAF en ventana angosta" loading="lazy"></button>
+            <figcaption>Diseño adaptable: SOMAF en ventana angosta, con menú desplegable.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ARQUITECTURA Y TECNOLOGÍAS ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo está hecho</p>
+        <h2>Arquitectura y tecnologías</h2>
+
+        <div class="tecnologias">
+          <div class="tecnologia aparecer">
+            <h3>Frontend</h3>
+            <p>HTML, CSS y JavaScript, conectado a la API con <em>fetch</em> y token de acceso.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>Backend</h3>
+            <p>API REST en ASP.NET Core con Dapper y procedimientos almacenados.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>Base de datos</h3>
+            <p>SQL Server, con restricciones y llaves foráneas para cuidar la integridad de los datos.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>Seguridad</h3>
+            <p>JWT, contraseñas cifradas con BCrypt, permisos por rol y licencia firmada.</p>
+          </div>
+        </div>
+
+        <figure class="figura-ancha aparecer">
+          <img src="../img/proyectos/somaf/arquitectura.png" alt="Diagrama: el frontend se comunica con la API SOMAF, que usa Dapper para llegar a SQL Server; las herramientas de prueba verifican cada capa" loading="lazy">
+          <figcaption>Flujo de SOMAF y los puntos donde se verifica cada capa con las pruebas.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== CALIDAD Y PRUEBAS ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Calidad</p>
+        <h2>Probado a fondo</h2>
+        <div class="bloque">
+          <p>
+            SOMAF pasó por un plan de pruebas completo: funcionales, de seguridad, unitarias, de
+            rendimiento, carga, estrés, volumen, robustez y usabilidad. Cada defecto encontrado se
+            corrigió y se volvió a probar el mismo día.
+          </p>
+        </div>
+
+        <div class="cifras">
+          <div class="cifra aparecer"><strong>61 de 61</strong><span>casos de prueba aprobados</span></div>
+          <div class="cifra aparecer"><strong>100 %</strong><span>de los 85 requerimientos funcionales cubiertos</span></div>
+          <div class="cifra aparecer"><strong>40</strong><span>pruebas unitarias superadas con xUnit y Moq</span></div>
+          <div class="cifra aparecer"><strong>200</strong><span>usuarios simultáneos sin errores en la prueba de estrés</span></div>
+          <div class="cifra aparecer"><strong>592 ms</strong><span>para importar 2000 activos de una vez</span></div>
+          <div class="cifra aparecer"><strong>77,5</strong><span>de 100 en satisfacción de uso (SUS), por encima del promedio de 68</span></div>
+        </div>
+
+        <h3 class="subtitulo">Herramientas de prueba</h3>
+        <p class="etiquetas"><span>Postman</span><span>Selenium IDE</span><span>xUnit y Moq</span><span>Apache JMeter</span><span>SQL Server Management Studio</span></p>
+
+        <div class="galeria">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/jmeter-estres.jpg" alt="Informe de JMeter de la prueba de estrés" loading="lazy"></button>
+            <figcaption>Prueba de estrés con JMeter: hasta 200 usuarios y 100 % de peticiones correctas.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/xunit.jpg" alt="Explorador de pruebas de Visual Studio" loading="lazy"></button>
+            <figcaption>Las 40 pruebas unitarias superadas en Visual Studio.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/somaf/postman-regresion.jpg" alt="Resultados de la regresión en Postman" loading="lazy"></button>
+            <figcaption>Regresión automatizada en Postman: 35 de 35 pruebas aprobadas.</figcaption>
+          </figure>
+        </div>
+
+        <p class="nota">
+          SOMAF es un proyecto propio en desarrollo, creado durante mi formación como tecnóloga en
+          Análisis y Desarrollo de Software. Las capturas corresponden al ambiente local de pruebas
+          y usan datos ficticios.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== CIERRE ========== -->
+    <section class="seccion seccion--clara cierre">
+      <div class="contenedor">
+        <h2>¿Tu organización necesita algo así?</h2>
+        <p>Conversemos sobre lo que necesitas y cómo la tecnología puede ayudarte.</p>
+        <div class="inicio__botones">
+          <a href="../index.html#contacto" class="boton">Cuéntame tu proyecto</a>
+          <a href="../index.html#portafolio" class="boton boton--borde">Volver al portafolio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="../img/techagora-logo-horizontal-blanco.svg" alt="TECHAGORA" width="170" height="49"><span class="pie__autora">Natalia Rincón</span>
+      <p>© <span id="anio">2026</span> TECHAGORA · Tecnología que piensa en las personas · Zipaquirá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

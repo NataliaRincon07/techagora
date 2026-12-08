@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHAGORA · Tecnología que piensa en las personas</title>
+  <meta name="description" content="Sitios web claros, cercanos y hechos a la medida para negocios, colegios y docentes. Filosofía y tecnología para organizaciones.">
+
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fuentes de Google: Roboto Condensed (títulos), Lora (lemas) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO ========== -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="#inicio" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
+        <img src="img/techagora-logo-horizontal.svg" alt="TECHAGORA" width="190" height="55">
+      </a>
+
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="#sobre">Sobre TECHAGORA</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#como-trabajo">Cómo trabajo</a>
+        <a href="#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== 1. INICIO ========== -->
+    <section class="inicio" id="inicio">
+      <div class="contenedor inicio__grid">
+        <div class="inicio__texto">
+          <p class="etiqueta">TECHAGORA · Filosofía y tecnología</p>
+          <h1>Tecnología que piensa en las personas.</h1>
+          <p class="inicio__presentacion">
+            Soy Natalia Rincón, filósofa, docente y desarrolladora.
+            Creo sitios web claros, cercanos y hechos a la medida.
+          </p>
+          <p class="frase">Escucho tu proyecto, lo entiendo y lo convierto en un sitio web que comunica.</p>
+          <div class="inicio__botones">
+            <a href="#contacto" class="boton">Cuéntame tu proyecto</a>
+            <a href="#portafolio" class="boton boton--borde">Ver portafolio</a>
+          </div>
+        </div>
+        <div class="inicio__sello" aria-hidden="true">
+          <img src="img/techagora-sello.svg" alt="" class="sello-giratorio" width="420" height="420">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. SOBRE TECHAGORA ========== -->
+    <section class="seccion" id="sobre">
+      <div class="contenedor">
+        <p class="etiqueta">Sobre TECHAGORA</p>
+        <h2>Un ágora para tu proyecto</h2>
+        <div class="sobre__texto aparecer">
+          <p>
+            En la antigua Atenas, el ágora era la plaza donde la gente se reunía a conversar
+            y pensar en común. TECHAGORA lleva esa idea a la web: sitios que nacen del diálogo
+            con quien los necesita.
+          </p>
+          <p>
+            Detrás de cada proyecto hay formación en filosofía, experiencia en educación y
+            desarrollo de software. Por eso el trabajo empieza escuchando, sigue con preguntas
+            claras y termina en un sitio que se entiende y funciona.
+          </p>
+        </div>
+
+        <h3 class="subtitulo">Lo que nos guía</h3>
+        <div class="tarjetas tarjetas--3">
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-11 7-20 16-20s16 9 16 20" /><path d="M16 34c0-6 3.5-11 8-11s8 5 8 11" /><circle cx="24" cy="34" r="2.5" /></svg>
+            <h4>Escuchar</h4>
+            <p>Antes de diseñar, entiendo qué necesita tu proyecto y a quién le habla.</p>
+          </article>
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14" /><path d="M24 14v10l7 5" /></svg>
+            <h4>Claridad</h4>
+            <p>Explico cada paso sin tecnicismos, para que siempre sepas en qué va tu sitio.</p>
+          </article>
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38 38 10" /><path d="M30 10h8v8" /><path d="M10 22v16h16" /></svg>
+            <h4>A la medida</h4>
+            <p>Cada sitio se diseña y programa para tu negocio, colegio u organización.</p>
+          </article>
+        </div>
+
+        <div class="vision aparecer">
+          <h3>Hacia dónde vamos</h3>
+          <p>
+            TECHAGORA crece hacia soluciones de filosofía y tecnología para organizaciones.
+            La primera, <strong>SOMAF</strong>, ya está en desarrollo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. SERVICIOS ========== -->
+    <section class="seccion seccion--clara" id="servicios">
+      <div class="contenedor">
+        <p class="etiqueta">Servicios</p>
+        <h2>¿En qué te puedo ayudar?</h2>
+
+        <div class="tarjetas tarjetas--4">
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h32v20H8z" /><path d="M6 20 10 8h28l4 12" /><path d="M20 40V30h8v10" /></svg>
+            <h4>Páginas web para negocios</h4>
+            <p>Tu emprendimiento en internet con información clara, servicios, ubicación y formulario de contacto.</p>
+          </article>
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18 24 9l18 9-18 9z" /><path d="M14 22v10c3 3 7 4 10 4s7-1 10-4V22" /><path d="M42 18v12" /></svg>
+            <h4>Sitios para colegios y docentes</h4>
+            <p>Espacios para compartir noticias, recursos de clase, calendarios e inscripciones.</p>
+          </article>
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" /><circle cx="24" cy="24" r="8" /><circle cx="24" cy="24" r="1.5" /></svg>
+            <h4>Landing pages</h4>
+            <p>Una página con un solo objetivo: lanzar un producto, promocionar un evento o recibir inscripciones.</p>
+          </article>
+          <article class="tarjeta aparecer">
+            <svg class="tarjeta__icono" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8a9 9 0 0 0-8 12L9 33a3.5 3.5 0 0 0 5 5l13-13a9 9 0 0 0 12-8l-6 2-4-4z" /></svg>
+            <h4>Mantenimiento</h4>
+            <p>Actualizo contenidos, reviso que todo funcione y mantengo tu sitio al día.</p>
+          </article>
+        </div>
+
+        <h3 class="subtitulo">Próximamente</h3>
+        <article class="somaf aparecer">
+          <span class="insignia">En desarrollo</span>
+          <h4>SOMAF</h4>
+          <p class="somaf__nombre">Sistema Organizacional de Mantenimiento y Análisis Filosófico</p>
+          <p class="frase frase--clara">Gestión del mantenimiento con una mirada humana.</p>
+          <p>
+            Una plataforma para que las organizaciones gestionen sus solicitudes y órdenes de
+            mantenimiento, y reflexionen sobre cómo trabajan sus equipos.
+          </p>
+          <a href="proyectos/somaf.html" class="ver-mas ver-mas--verde">Conoce el avance <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== 4. PORTAFOLIO ========== -->
+    <section class="seccion" id="portafolio">
+      <div class="contenedor">
+        <p class="etiqueta">Portafolio</p>
+        <h2>Proyectos</h2>
+        <p class="intro">Cada proyecto es una conversación convertida en sitio web. Estos son algunos de ellos.</p>
+
+        <!-- Cada tarjeta lleva a la página del proyecto, en la carpeta proyectos/ -->
+        <div class="proyectos">
+
+          <a href="proyectos/patas-firmes.html" class="proyecto aparecer">
+<div class="proyecto__imagen">
+  <img src="img/proyectos/patas-firmes/inicio.png" alt="Página de inicio de Patas Firmes">
+</div>
+            <div class="proyecto__info">
+              <p class="proyecto__tipo">Sitio web · Negocio local · <em>Demostrativo</em></p>
+              <h3>Patas Firmes</h3>
+              <p>Un sitio cálido y cercano para una escuela de adiestramiento canino en Zipaquirá, con reserva de clases, blog y detalles que lo hacen memorable.</p>
+              <p class="etiquetas"><span>WordPress</span><span>Elementor</span><span>Diseño propio</span></p>
+              <span class="ver-mas">Ver más <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a href="proyectos/cafe-malva.html" class="proyecto aparecer">
+            <!-- CAMBIAR: cuando tengas la captura, reemplaza este div por
+                 <div class="proyecto__imagen"><img src="img/proyectos/cafe-malva/inicio.jpg" alt="Página de inicio de Café Malva"></div> -->
+            <div class="proyecto__imagen proyecto__imagen--malva">
+              <span>☕ Café Malva</span>
+              <span class="insignia insignia--malva">En construcción</span>
+            </div>
+            <div class="proyecto__info">
+              <p class="proyecto__tipo">Sitio web · Café · <em>Demostrativo</em></p>
+              <h3>Café Malva</h3>
+              <p>Un sitio para un café de Zipaquirá: su carta, su ambiente y una forma sencilla de visitarlo. Hecho en WordPress con código propio, sin plantillas.</p>
+              <p class="etiquetas"><span>WordPress</span><span>Código propio</span><span>Diseño propio</span></p>
+              <span class="ver-mas">Ver más <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a href="proyectos/techagora.html" class="proyecto aparecer">
+            <div class="proyecto__imagen">
+              <img src="img/proyectos/techagora/inicio.jpg" alt="Página de inicio del sitio TECHAGORA">
+            </div>
+            <div class="proyecto__info">
+              <p class="proyecto__tipo">Sitio web · Marca propia</p>
+              <h3>TECHAGORA</h3>
+              <p>Este mismo sitio: identidad, textos y código hechos desde cero, sin plantillas ni constructores.</p>
+              <p class="etiquetas"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SVG</span></p>
+              <span class="ver-mas">Ver más <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a href="proyectos/somaf.html" class="proyecto aparecer">
+            <div class="proyecto__imagen">
+              <img src="img/proyectos/somaf/dashboard.jpg" alt="Tablero principal de SOMAF">
+              <span class="insignia insignia--verde">En desarrollo</span>
+            </div>
+            <div class="proyecto__info">
+              <p class="proyecto__tipo">Aplicación web · Organizaciones</p>
+              <h3>SOMAF</h3>
+              <p>Gestión del mantenimiento con una mirada humana: solicitudes, órdenes de trabajo, inventario y bienestar de los equipos en un solo sistema.</p>
+              <p class="etiquetas"><span>ASP.NET Core</span><span>SQL Server</span><span>JavaScript</span></p>
+              <span class="ver-mas">Ver más <span aria-hidden="true">→</span></span>
+            </div>
+          </a>          
+
+          <a href="#contacto" class="proyecto proyecto--siguiente aparecer">
+            <span class="proyecto--siguiente__mas" aria-hidden="true">+</span>
+            <h3>¿Tu negocio podría ser el siguiente?</h3>
+            <span class="boton boton--pequeno">Cuéntame tu proyecto</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. CÓMO TRABAJO ========== -->
+    <section class="seccion seccion--clara" id="como-trabajo">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo trabajo</p>
+        <h2>Un buen sitio web empieza con una buena conversación</h2>
+
+        <ol class="pasos">
+          <li class="paso aparecer">
+            <span class="paso__numero">1</span>
+            <h4>Hablamos</h4>
+            <p>Me cuentas tu idea, a quién quieres llegar y qué necesitas. Yo escucho y pregunto.</p>
+          </li>
+          <li class="paso aparecer">
+            <span class="paso__numero">2</span>
+            <h4>Propuesta</h4>
+            <p>Te envío un plan claro con secciones, tiempos y valor, sin letra pequeña.</p>
+          </li>
+          <li class="paso aparecer">
+            <span class="paso__numero">3</span>
+            <h4>Diseño</h4>
+            <p>Te muestro cómo se verá tu sitio y lo ajustamos juntos antes de construirlo.</p>
+          </li>
+          <li class="paso aparecer">
+            <span class="paso__numero">4</span>
+            <h4>Entrega</h4>
+            <p>Publico tu sitio, revisamos que todo funcione y te explico cómo usarlo.</p>
+          </li>
+          <li class="paso aparecer">
+            <span class="paso__numero">5</span>
+            <h4>Acompañamiento</h4>
+            <p>Sigo disponible para cambios, dudas y mantenimiento.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 6. CONTACTO ========== -->
+    <section class="seccion contacto" id="contacto">
+      <div class="contenedor contacto__grid">
+        <div class="contacto__texto">
+          <p class="etiqueta etiqueta--clara">Contacto</p>
+          <h2>Cuéntame tu proyecto</h2>
+          <p>
+            ¿Tienes una idea, un negocio o una institución que necesita estar en internet?
+            Escríbeme y conversemos sin compromiso.
+          </p>
+
+          <h3 class="contacto__otros">También puedes encontrarme en</h3>
+          <ul class="redes">
+            <li><a href="mailto:nataliarinconwordpress@gmail.com">✉️ nataliarinconwordpress@gmail.com</a></li>
+            <li><a href="https://www.workana.com/freelancer/d99d1e5204aaa876117ba62f6abad69e" target="_blank" rel="noopener">Workana</a></li>
+            <li><a href="https://www.linkedin.com/in/natalia-rinc%C3%B3n-40659b196/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <!-- El formulario usa FormSubmit: los mensajes llegan al correo sin necesidad de servidor -->
+        <form class="formulario" id="formulario" action="https://formsubmit.co/ajax/nataliarinconwordpress@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nuevo mensaje desde TECHAGORA">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
+
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="Nombre" required autocomplete="name">
+
+          <label for="correo">Correo</label>
+          <input type="email" id="correo" name="Correo" required autocomplete="email">
+
+          <label for="tipo">¿Qué tipo de proyecto tienes?</label>
+          <select id="tipo" name="Tipo de proyecto" required>
+            <option value="" disabled selected>Elige una opción</option>
+            <option>Página para negocio</option>
+            <option>Sitio para colegio o docente</option>
+            <option>Landing page</option>
+            <option>Mantenimiento</option>
+            <option>Otro</option>
+          </select>
+
+          <label for="mensaje">Cuéntame un poco más</label>
+          <textarea id="mensaje" name="Mensaje" rows="5" required></textarea>
+
+          <button type="submit" class="boton boton--ancho" id="botonEnviar">Enviar mensaje</button>
+          <p class="formulario__aviso" id="aviso" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="img/techagora-logo-horizontal-blanco.svg" alt="TECHAGORA" width="170" height="49"><span class="pie__autora">Natalia Rincón</span>
+      <p>© <span id="anio">2026</span> TECHAGORA · Tecnología que piensa en las personas · Zipaquirá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

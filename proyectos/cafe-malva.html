@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Malva · Proyecto · TECHAGORA</title>
+  <meta name="description" content="Café Malva: sitio web demostrativo para un café en Zipaquirá, en construcción.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO (enlaces hacia la página principal) ========== -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="../index.html" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
+        <img src="../img/techagora-logo-horizontal.svg" alt="TECHAGORA" width="190" height="55">
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="../index.html#sobre">Sobre TECHAGORA</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#portafolio">Portafolio</a>
+        <a href="../index.html#como-trabajo">Cómo trabajo</a>
+        <a href="../index.html#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== CABECERA DEL PROYECTO ========== -->
+    <section class="proyecto-cabecera">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta">
+          <a href="../index.html">Inicio</a> / <a href="../index.html#portafolio">Portafolio</a> / Café Malva
+        </nav>
+
+        <div class="proyecto-cabecera__grid">
+          <div>
+            <span class="insignia insignia--malva">En construcción</span>
+            <h1>Café Malva</h1>
+            <p class="proyecto-cabecera__sub">Café · Zipaquirá · Proyecto demostrativo</p>
+            <!-- CAMBIAR: ajusta la frase y la descripción a lo que muestra tu sitio -->
+            <p class="frase frase--malva">Un lugar para quedarse un rato más.</p>
+            <p>
+              Un sitio para un café de Zipaquirá que muestra su carta, su ambiente y la forma más
+              fácil de visitarlo. Está hecho en WordPress, pero con diseño y código propios, sin plantillas.
+            </p>
+            <dl class="datos">
+              <div><dt>Tipo</dt><dd>Sitio web para negocio</dd></div>
+              <div><dt>Herramientas</dt><dd>WordPress · Código propio</dd></div>
+              <div><dt>Estado</dt><dd>En construcción</dd></div>
+            </dl>
+            <div class="inicio__botones">
+              <!-- CAMBIAR: enlace de GitHub Pages cuando lo publiques -->
+              <a href="#" class="boton" data-pendiente>Visitar el sitio</a>
+            </div>
+          </div>
+          <!-- CAMBIAR: reemplaza el div por <img class="proyecto-cabecera__portada" src="../img/proyectos/cafe-malva/inicio.jpg" alt="Página de inicio de Café Malva"> -->
+          <div class="proyecto-cabecera__portada proyecto__imagen proyecto__imagen--malva" style="aspect-ratio:16/10">
+            <span>☕ Café Malva</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EL RETO ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">El reto</p>
+        <h2>Llevar el ambiente del café a la pantalla</h2>
+        <div class="bloque">
+          <p>
+            Muchos cafés de la región solo están en redes sociales, donde la carta, los horarios y la
+            ubicación se pierden entre publicaciones. Café Malva busca reunir todo eso en un solo lugar,
+            con un estilo cálido que invite a visitarlo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LO QUE INCLUYE ========== -->
+    <!-- CAMBIAR: revisa estas tarjetas y deja solo lo que de verdad tiene tu sitio -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Lo que incluye</p>
+        <h2>Páginas y funciones</h2>
+        <div class="modulos">
+          <article class="modulo modulo--malva aparecer">
+            <h3>Carta digital</h3>
+            <p>Bebidas, comidas y postres organizados por categorías, con sus precios.</p>
+          </article>
+          <article class="modulo modulo--malva aparecer">
+            <h3>Galería</h3>
+            <p>Fotos de los platos y del lugar para conocer el ambiente antes de llegar.</p>
+          </article>
+          <article class="modulo modulo--malva aparecer">
+            <h3>Visítanos</h3>
+            <p>Ubicación, mapa y horarios de atención.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALERÍA ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Así se ve</p>
+        <h2>Recorrido por el sitio</h2>
+        <!-- CAMBIAR: guarda las capturas en img/proyectos/cafe-malva/ y reemplaza cada div.marcador por:
+             <button type="button" data-visor><img src="../img/proyectos/cafe-malva/NOMBRE.jpg" alt="DESCRIPCIÓN" loading="lazy"></button> -->
+        <div class="galeria galeria--destacada">
+          <figure><div class="marcador">Captura: página de inicio</div><figcaption>Página de inicio.</figcaption></figure>
+          <figure><div class="marcador">Captura: carta</div><figcaption>Carta digital.</figcaption></figure>
+          <figure><div class="marcador">Captura: galería</div><figcaption>Galería del lugar.</figcaption></figure>
+          <figure><div class="marcador">Captura: ubicación y horarios</div><figcaption>Ubicación y horarios.</figcaption></figure>
+          <figure><div class="marcador">Captura: detalle de diseño</div><figcaption>Un detalle del diseño.</figcaption></figure>
+          <figure><div class="marcador">Captura: versión celular</div><figcaption>Vista en el celular.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CIERRE ========== -->
+    <section class="seccion seccion--clara cierre">
+      <div class="contenedor">
+        <h2>¿Tu negocio podría ser el siguiente?</h2>
+        <p>Conversemos sobre tu idea y creemos un sitio que hable por ti.</p>
+        <div class="inicio__botones">
+          <a href="../index.html#contacto" class="boton">Cuéntame tu proyecto</a>
+          <a href="../index.html#portafolio" class="boton boton--borde">Volver al portafolio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="../img/techagora-logo-horizontal-blanco.svg" alt="TECHAGORA" width="170" height="49"><span class="pie__autora">Natalia Rincón</span>
+      <p>© <span id="anio">2026</span> TECHAGORA · Tecnología que piensa en las personas · Zipaquirá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
