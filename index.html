@@ -284,11 +284,12 @@
           </ul>
         </div>
 
-        <!-- El formulario usa FormSubmit: los mensajes llegan al correo sin necesidad de servidor -->
-        <form class="formulario" id="formulario" action="https://formsubmit.co/ajax/nataliarinconwordpress@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nuevo mensaje desde TECHAGORA">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
+<!-- El formulario usa Web3Forms: los mensajes llegan al correo sin necesidad de servidor -->
+        <form class="formulario" id="formulario" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="e64d3ee2-0d8a-49aa-8432-79331e3408a6">
+          <input type="hidden" name="subject" value="Nuevo mensaje desde TECHAGORA">
+          <input type="hidden" name="from_name" value="Sitio TECHAGORA">
+          <input type="checkbox" name="botcheck" class="oculto" tabindex="-1" autocomplete="off">
 
           <label for="nombre">Nombre</label>
           <input type="text" id="nombre" name="Nombre" required autocomplete="name">
