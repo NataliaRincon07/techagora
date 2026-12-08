@@ -627,3 +627,104 @@ a.proyecto:hover .ver-mas span, a.ver-mas:hover span { transform: translateX(5px
   .pie__fila { grid-template-columns: 1fr; }
   .pie__fila p { grid-column: 1; grid-row: auto; text-align: left; margin-top: .8rem; }
 }
+
+/* =========================================================
+   PÁGINA DE PRECIOS (precios.html)
+   ========================================================= */
+.paquetes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 2rem; align-items: stretch; }
+.paquete {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.8rem 1.4rem;
+  box-shadow: var(--sombra);
+}
+.paquete--destacado { border: 2px solid var(--azul); }
+.paquete--destacado .insignia { position: absolute; top: -.8rem; left: 1.4rem; right: auto; }
+.paquete h3 { font-size: 1.35rem; margin-bottom: .3rem; }
+.paquete__ideal { font-size: .92rem; min-height: 3em; }
+.paquete__precio { font-family: var(--titulos); font-size: 2rem; color: var(--azul); font-weight: 700; margin: .4rem 0 1rem; }
+.paquete__precio span { display: block; font-family: var(--cuerpo); font-size: .8rem; font-weight: 600; color: var(--texto); text-transform: uppercase; letter-spacing: .08em; }
+.paquete__precio small { font-size: 1rem; }
+.paquete__lista { list-style: none; padding: 0; margin: 0 0 1rem; flex: 1; }
+.paquete__lista li { position: relative; padding-left: 1.5rem; margin-bottom: .5rem; font-size: .93rem; }
+.paquete__lista li::before { content: "✓"; position: absolute; left: 0; color: var(--azul); font-weight: 700; }
+.paquete__tiempo { font-size: .85rem; font-weight: 600; color: var(--pizarra); border-top: 1px solid var(--borde); padding-top: .8rem; margin-bottom: .6rem; }
+
+.tabla-precios { overflow-x: auto; margin-top: 1.5rem; }
+.tabla-precios table { width: 100%; border-collapse: collapse; background: var(--blanco); border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); }
+.tabla-precios th, .tabla-precios td { text-align: left; padding: .9rem 1.1rem; border-bottom: 1px solid var(--borde); }
+.tabla-precios th { background: var(--pizarra); color: var(--blanco); font-weight: 600; font-size: .9rem; }
+.tabla-precios td:first-child { font-weight: 600; color: var(--pizarra); }
+.tabla-precios td:last-child { white-space: nowrap; font-weight: 600; color: var(--azul); }
+
+.modulos--2 { grid-template-columns: repeat(2, 1fr); }
+
+.ejemplo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+.ejemplo__columna { background: var(--blanco); border-radius: var(--radio); padding: 1.6rem; box-shadow: var(--sombra); border-top: 4px solid var(--azul); }
+.ejemplo__columna--ahorro { border-top-color: var(--verde); }
+.ejemplo__lista { list-style: none; padding: 0; margin: 0; }
+.ejemplo__lista li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px dashed var(--borde); font-size: .95rem; }
+.ejemplo__total { border-bottom: 0 !important; font-weight: 700; font-size: 1.15rem !important; color: var(--pizarra); padding-top: .9rem !important; }
+
+.calculadora { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.5rem; align-items: start; }
+.calculadora fieldset { border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.2rem; background: var(--blanco); margin: 0; }
+.calculadora legend { font-family: var(--titulos); font-weight: 700; font-size: 1.1rem; color: var(--pizarra); padding: 0 .4rem; }
+.opcion { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; padding: .55rem 0; border-bottom: 1px solid var(--fondo); font-size: .95rem; cursor: pointer; }
+.opcion span { margin-left: auto; font-size: .85rem; font-weight: 600; color: var(--azul); }
+.opcion input[type="radio"], .opcion input[type="checkbox"] { width: 1.1rem; height: 1.1rem; accent-color: var(--azul); }
+.opcion--cantidad input { width: 4rem; padding: .35rem .5rem; border: 1px solid var(--borde); border-radius: 8px; font: inherit; }
+.calculadora__total {
+  grid-column: 1 / -1;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+  background: var(--pizarra); color: #E6EEF1; border-radius: var(--radio); padding: 1.4rem 1.8rem;
+}
+.calculadora__total p { margin: 0; }
+.calculadora__valor { font-family: var(--titulos); font-size: 2.4rem; font-weight: 700; color: var(--blanco); }
+
+.preguntas { margin-top: 1.5rem; display: grid; gap: .8rem; max-width: 800px; }
+.preguntas details { background: var(--blanco); border: 1px solid var(--borde); border-radius: 10px; padding: 1rem 1.2rem; }
+.preguntas summary { cursor: pointer; font-weight: 600; color: var(--pizarra); }
+.preguntas details p { margin: .8rem 0 0; }
+
+/* Catálogo de funciones */
+.nivel { margin: 2.2rem 0 .2rem; font-size: 1.2rem; }
+.funciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1rem; }
+.funcion {
+  display: flex; flex-direction: column;
+  background: var(--blanco); border: 1px solid var(--borde); border-radius: 10px;
+  padding: 1.1rem 1.2rem; border-top: 4px solid var(--celeste);
+}
+.funcion h4 { font-size: 1.05rem; margin-bottom: .3rem; }
+.funcion p { font-size: .9rem; margin: 0 0 .8rem; flex: 1; }
+.funcion--especial { border-top-color: var(--azul); }
+.funcion--avanzada { border-top-color: var(--pizarra); }
+.funcion__precio {
+  align-self: flex-start; font-weight: 700; font-size: .95rem; color: var(--azul);
+  background: #EAF5F8; padding: .25rem .7rem; border-radius: 999px;
+}
+.funcion__precio--incluido { color: var(--verde); background: #E8F3EC; }
+.funcion--avanzada .funcion__precio { color: var(--pizarra); background: var(--fondo); }
+
+@media (max-width: 960px) {
+  .paquetes { grid-template-columns: repeat(2, 1fr); }
+  .funciones { grid-template-columns: repeat(2, 1fr); }
+  .calculadora { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .paquetes, .ejemplo, .modulos--2, .funciones { grid-template-columns: 1fr; }
+  .calculadora__valor { font-size: 2rem; }
+}
+
+/* Ejemplos de la página de precios */
+.ejemplo__columna h4 { font-size: 1.15rem; margin-bottom: .6rem; }
+.ejemplo-cotiza {
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;
+  background: var(--blanco); border-radius: var(--radio); padding: 1.6rem 1.8rem;
+  box-shadow: var(--sombra); border-top: 4px solid var(--pizarra); margin-top: 1rem;
+}
+.ejemplo-cotiza div { flex: 1 1 420px; }
+.ejemplo-cotiza p:last-child { margin-bottom: 0; }

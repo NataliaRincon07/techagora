@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precios y paquetes · TECHAGORA</title>
+  <meta name="description" content="Precios de referencia de TECHAGORA: landing pages, sitios para negocios, colegios y docentes, extras y formas de hacer tu sitio más económico.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO ========== -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="index.html" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
+        <img src="img/techagora-logo-horizontal.svg" alt="TECHAGORA" width="190" height="55">
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="index.html#sobre">Sobre TECHAGORA</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#portafolio">Portafolio</a>
+        <a href="index.html#como-trabajo">Cómo trabajo</a>
+        <a href="precios.html" class="activo">Precios</a>
+        <a href="index.html#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== CABECERA ========== -->
+    <section class="proyecto-cabecera">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta">
+          <a href="index.html">Inicio</a> / Precios
+        </nav>
+        <p class="etiqueta">Precios y paquetes</p>
+        <h1>¿Cuánto cuesta tu sitio web?</h1>
+        <p class="frase">Precios claros, sin letra pequeña.</p>
+        <div class="bloque">
+          <p>
+            Aquí encuentras precios de referencia para cada tipo de sitio, lo que incluye cada
+            paquete y cómo hacerlo más económico. El valor final lo confirmamos después de
+            conversar sobre tu proyecto.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PAQUETES ========== -->
+    <!-- CAMBIAR: para actualizar un precio, cámbialo aquí Y en la calculadora (data-precio) más abajo -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Paquetes</p>
+        <h2>Elige el punto de partida</h2>
+
+        <div class="paquetes">
+          <article class="paquete aparecer">
+            <h3>Landing page</h3>
+            <p class="paquete__ideal">Para lanzar un producto, un evento o recibir inscripciones.</p>
+            <p class="paquete__precio"><span>Desde</span> $700.000</p>
+            <ul class="paquete__lista">
+              <li>Una sola página con varias secciones</li>
+              <li>Formulario de contacto</li>
+              <li>Botón de WhatsApp y redes sociales</li>
+              <li>Diseño adaptable a celular</li>
+              <li>SEO básico para aparecer en Google</li>
+              <li>Redacción de los textos</li>
+            </ul>
+            <p class="paquete__tiempo">Entrega: 1 a 2 semanas</p>
+          </article>
+
+          <article class="paquete aparecer">
+            <h3>Sitio para colegio o docente</h3>
+            <p class="paquete__ideal">Para compartir noticias, recursos de clase e inscripciones.</p>
+            <p class="paquete__precio"><span>Desde</span> $1.200.000</p>
+            <ul class="paquete__lista">
+              <li>Hasta 5 páginas</li>
+              <li>Sección de noticias o blog</li>
+              <li>Espacio para recursos y calendario</li>
+              <li>Formulario de contacto o inscripción</li>
+              <li>Diseño adaptable y SEO básico</li>
+              <li>Capacitación para que publiques tú</li>
+            </ul>
+            <p class="paquete__tiempo">Entrega: 3 a 4 semanas</p>
+          </article>
+
+          <article class="paquete paquete--destacado aparecer">
+            <span class="insignia insignia--azul">El más pedido</span>
+            <h3>Sitio para negocio</h3>
+            <p class="paquete__ideal">Para que tu emprendimiento tenga presencia profesional en internet.</p>
+            <p class="paquete__precio"><span>Desde</span> $1.500.000</p>
+            <ul class="paquete__lista">
+              <li>Hasta 5 páginas: inicio, nosotros, servicios, contacto y blog</li>
+              <li>Servicios con precios y preguntas frecuentes</li>
+              <li>Formulario de contacto, WhatsApp y mapa</li>
+              <li>Diseño adaptable y SEO básico</li>
+              <li>Redacción de los textos</li>
+              <li>Capacitación para que lo actualices</li>
+            </ul>
+            <p class="paquete__tiempo">Entrega: 3 a 4 semanas</p>
+            <a href="proyectos/patas-firmes.html" class="ver-mas">Ver un ejemplo <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="paquete aparecer">
+            <h3>Mantenimiento</h3>
+            <p class="paquete__ideal">Para sitios que ya existen y necesitan cuidado.</p>
+            <p class="paquete__precio"><span>Desde</span> $150.000<small>/mes</small></p>
+            <ul class="paquete__lista">
+              <li>Cambios de textos, imágenes y precios</li>
+              <li>Revisión de que todo funcione</li>
+              <li>Actualizaciones y copias de seguridad</li>
+              <li>Soporte por mensaje</li>
+            </ul>
+            <p class="paquete__tiempo">Hasta 3 horas de cambios al mes</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXTRAS ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Extras</p>
+        <h2>¿Quieres algo más?</h2>
+        <p class="intro">Puedes sumar cualquiera de estos extras a tu paquete.</p>
+
+        <div class="tabla-precios aparecer">
+          <table>
+            <thead>
+              <tr><th scope="col">Extra</th><th scope="col">Qué es</th><th scope="col">Valor</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Página adicional</td><td>Una página más, por ejemplo galería o equipo.</td><td>$150.000</td></tr>
+              <tr><td>Logo e identidad básica</td><td>Logo, colores y tipografías de tu marca.</td><td>$300.000</td></tr>
+              <tr><td>Formulario de reservas o inscripciones</td><td>Con pasos claros y autorización de datos personales.</td><td>$150.000</td></tr>
+              <tr><td>Artículo para el blog</td><td>Un artículo escrito y publicado.</td><td>$60.000 c/u</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CATÁLOGO DE FUNCIONES ========== -->
+    <!-- CAMBIAR: si cambias un precio aquí, cámbialo también en la calculadora (data-precio) -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Catálogo de funciones</p>
+        <h2>Detalles que hacen tu sitio único</h2>
+        <p class="intro">Entre más elaborada es una función, más tiempo toma programarla y probarla. Por eso no todas cuestan lo mismo.</p>
+
+        <h3 class="nivel">Incluidas en todos los paquetes</h3>
+        <div class="funciones">
+          <article class="funcion aparecer"><h4>Botón flotante de WhatsApp</h4><p>Siempre visible para que te escriban con un clic.</p><span class="funcion__precio funcion__precio--incluido">Incluido</span></article>
+          <article class="funcion aparecer"><h4>Botón "volver arriba"</h4><p>Para regresar al inicio en páginas largas.</p><span class="funcion__precio funcion__precio--incluido">Incluido</span></article>
+          <article class="funcion aparecer"><h4>Animaciones suaves al bajar</h4><p>Los contenidos aparecen con un movimiento sutil.</p><span class="funcion__precio funcion__precio--incluido">Incluido</span></article>
+          <article class="funcion aparecer"><h4>Mapa y video</h4><p>Tu ubicación en Google Maps y videos de YouTube dentro del sitio.</p><span class="funcion__precio funcion__precio--incluido">Incluido</span></article>
+        </div>
+
+        <h3 class="nivel">Funciones básicas</h3>
+        <div class="funciones">
+          <article class="funcion aparecer"><h4>Galería con visor</h4><p>Las fotos se amplían con un clic y se recorren con flechas.</p><span class="funcion__precio">$80.000</span></article>
+          <article class="funcion aparecer"><h4>Barra de lectura</h4><p>Una barra que avanza mientras se lee un artículo del blog.</p><span class="funcion__precio">$50.000</span></article>
+          <article class="funcion aparecer"><h4>Cifras animadas</h4><p>Números que cuentan solos, como "500 clientes felices".</p><span class="funcion__precio">$60.000</span></article>
+          <article class="funcion aparecer"><h4>Aviso "Abierto ahora"</h4><p>Muestra si tu negocio está abierto según la hora del día.</p><span class="funcion__precio">$80.000</span></article>
+        </div>
+
+        <h3 class="nivel">Funciones especiales</h3>
+        <div class="funciones">
+          <article class="funcion funcion--especial aparecer"><h4>Elementos animados de tu marca</h4><p>Figuras que se mueven por el sitio, como las huellitas de Patas Firmes.</p><span class="funcion__precio">$150.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Cursor personalizado</h4><p>El puntero del mouse con la forma de tu marca.</p><span class="funcion__precio">$80.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Efecto sorpresa al enviar</h4><p>Una animación al enviar un formulario, como la lluvia de huellas.</p><span class="funcion__precio">$100.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Menú digital con código QR</h4><p>Tu carta por categorías, para abrir desde el celular en la mesa.</p><span class="funcion__precio">$200.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Calendario de eventos</h4><p>Fechas de clases, actividades o eventos fáciles de actualizar.</p><span class="funcion__precio">$150.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Modo oscuro</h4><p>Un botón para ver el sitio en colores oscuros.</p><span class="funcion__precio">$120.000</span></article>
+        </div>
+
+        <h3 class="nivel">Funciones avanzadas</h3>
+        <div class="funciones">
+          <article class="funcion funcion--avanzada aparecer"><h4>Pagos en línea</h4><p>Cobrar servicios o productos desde el sitio.</p><span class="funcion__precio">Se cotiza</span></article>
+          <article class="funcion funcion--avanzada aparecer"><h4>Área privada</h4><p>Un espacio con usuario y contraseña para clientes o estudiantes.</p><span class="funcion__precio">Se cotiza</span></article>
+          <article class="funcion funcion--avanzada aparecer"><h4>Reservas con disponibilidad</h4><p>Agenda que muestra solo los horarios libres.</p><span class="funcion__precio">Se cotiza</span></article>
+          <article class="funcion funcion--avanzada aparecer"><h4>Sitio en dos idiomas</h4><p>Tu sitio en español y en inglés.</p><span class="funcion__precio">Se cotiza</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MÁS ECONÓMICO ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Ahorra</p>
+        <h2>¿Cómo hacerlo más económico?</h2>
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>Trae tus textos</h3>
+            <p>Si ya tienes los textos de tu sitio, descontamos un 15 % del paquete.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Usa tu logo</h3>
+            <p>Si ya tienes logo y colores, no necesitas el extra de identidad.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Empieza pequeño</h3>
+            <p>Comienza con una landing page y luego crece con más páginas cuando lo necesites.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Menos páginas</h3>
+            <p>Junta información en menos páginas, por ejemplo "Nosotros" dentro del inicio.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Diseño sencillo</h3>
+            <p>Las funciones incluidas en el paquete ya hacen que tu sitio se vea profesional. Las especiales son opcionales.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Blog después</h3>
+            <p>Puedes dejar el blog para más adelante y escribir los artículos tú.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EJEMPLOS ========== -->
+    <!-- CAMBIAR: cuando tengas proyectos nuevos, agrega aquí su ejemplo -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Ejemplos reales</p>
+        <h2>¿Cuánto costaría un sitio como los de mi portafolio?</h2>
+        <p class="intro">Así se calcula el precio de proyectos que ya hice, con los mismos valores de esta página.</p>
+
+        <!-- Ejemplo 1: Patas Firmes -->
+        <h3 class="nivel">Patas Firmes · Sitio para negocio en WordPress</h3>
+        <div class="ejemplo aparecer">
+          <div class="ejemplo__columna">
+            <h4>Completo, tal como está</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Sitio para negocio</span><span>$1.500.000</span></li>
+              <li><span>Logo e identidad</span><span>$300.000</span></li>
+              <li><span>Formulario de reservas</span><span>$150.000</span></li>
+              <li><span>Huellitas animadas</span><span>$150.000</span></li>
+              <li><span>Cursor de huellita</span><span>$80.000</span></li>
+              <li><span>Lluvia de huellas al enviar</span><span>$100.000</span></li>
+              <li><span>Barra de lectura del blog</span><span>$50.000</span></li>
+              <li><span>3 artículos de blog</span><span>$180.000</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$2.510.000</span></li>
+            </ul>
+          </div>
+          <div class="ejemplo__columna ejemplo__columna--ahorro">
+            <h4>Versión más económica</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Sitio para negocio</span><span>$1.500.000</span></li>
+              <li><span>Tú traes los textos (−15 %)</span><span>−$225.000</span></li>
+              <li><span>Ya tienes logo</span><span>$0</span></li>
+              <li><span>Formulario de reservas</span><span>$150.000</span></li>
+              <li><span>Sin funciones especiales ni artículos</span><span>$0</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$1.425.000</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="nota"><a href="proyectos/patas-firmes.html">Conoce el proyecto Patas Firmes</a></p>
+
+        <!-- Ejemplo 2: TECHAGORA -->
+        <h3 class="nivel">TECHAGORA · Sitio de marca hecho con código propio</h3>
+        <div class="ejemplo aparecer">
+          <div class="ejemplo__columna">
+            <h4>Completo, tal como está</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Sitio para negocio (5 páginas)</span><span>$1.500.000</span></li>
+              <li><span>1 página adicional (precios)</span><span>$150.000</span></li>
+              <li><span>Rediseño de logo e identidad</span><span>$300.000</span></li>
+              <li><span>Galería con visor</span><span>$80.000</span></li>
+              <li><span>Sello animado de la marca</span><span>$150.000</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$2.180.000</span></li>
+            </ul>
+          </div>
+          <div class="ejemplo__columna ejemplo__columna--ahorro">
+            <h4>Versión más económica</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Landing page de una sola página</span><span>$700.000</span></li>
+              <li><span>Tú traes los textos (−15 %)</span><span>−$105.000</span></li>
+              <li><span>Ya tienes logo</span><span>$0</span></li>
+              <li><span>Sin galería ni animaciones especiales</span><span>$0</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$595.000</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="nota"><a href="proyectos/techagora.html">Conoce cómo se hizo TECHAGORA</a></p>
+
+        <!-- Ejemplo 3: SOMAF -->
+        <h3 class="nivel">SOMAF · Aplicación web a la medida</h3>
+        <div class="ejemplo-cotiza aparecer">
+          <div>
+            <p>
+              Cuando un proyecto necesita usuarios con contraseña, bases de datos, reportes o
+              funciones hechas a la medida, ya no es un sitio web sino una <strong>aplicación web</strong>.
+              SOMAF es un ejemplo: gestiona solicitudes de mantenimiento, inventario y encuestas, con
+              roles, permisos y reportes.
+            </p>
+            <p>Estos proyectos <strong>se cotizan</strong> después de conversar, porque cada uno es distinto.</p>
+          </div>
+          <a href="proyectos/somaf.html" class="boton boton--borde">Conoce SOMAF</a>
+        </div>
+
+        <p class="nota">Pronto: más ejemplos, como Café Malva y los nuevos proyectos que vaya creando.</p>
+      </div>
+    </section>
+
+    <!-- ========== CALCULADORA ========== -->
+    <!-- Los precios de la calculadora están en los atributos data-precio de cada opción -->
+    <section class="seccion" id="calculadora">
+      <div class="contenedor">
+        <p class="etiqueta">Calculadora</p>
+        <h2>Arma tu presupuesto</h2>
+        <p class="intro">Elige un paquete y los extras que necesitas. Es un valor aproximado: lo confirmamos al conversar.</p>
+
+        <form class="calculadora" id="calculadora-form">
+          <fieldset>
+            <legend>1. Paquete</legend>
+            <label class="opcion"><input type="radio" name="paquete" data-precio="700000" checked> Landing page <span>$700.000</span></label>
+            <label class="opcion"><input type="radio" name="paquete" data-precio="1200000"> Sitio para colegio o docente <span>$1.200.000</span></label>
+            <label class="opcion"><input type="radio" name="paquete" data-precio="1500000"> Sitio para negocio <span>$1.500.000</span></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Extras</legend>
+            <label class="opcion"><input type="checkbox" data-precio="300000"> Logo e identidad básica <span>$300.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="150000"> Formulario de reservas o inscripciones <span>$150.000</span></label>
+            <label class="opcion opcion--cantidad">
+              Páginas adicionales
+              <input type="number" id="paginas-extra" min="0" max="10" value="0" data-precio="150000" aria-label="Número de páginas adicionales">
+              <span>$150.000 c/u</span>
+            </label>
+            <label class="opcion opcion--cantidad">
+              Artículos de blog
+              <input type="number" id="articulos" min="0" max="20" value="0" data-precio="60000" aria-label="Número de artículos de blog">
+              <span>$60.000 c/u</span>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Funciones</legend>
+            <label class="opcion"><input type="checkbox" data-precio="80000"> Galería con visor <span>$80.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="50000"> Barra de lectura <span>$50.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="60000"> Cifras animadas <span>$60.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="80000"> Aviso "Abierto ahora" <span>$80.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="150000"> Elementos animados de tu marca <span>$150.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="80000"> Cursor personalizado <span>$80.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="100000"> Efecto sorpresa al enviar <span>$100.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="200000"> Menú digital con código QR <span>$200.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="150000"> Calendario de eventos <span>$150.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="120000"> Modo oscuro <span>$120.000</span></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>4. Ahorra</legend>
+            <label class="opcion"><input type="checkbox" id="tengo-textos" data-descuento="0.15"> Ya tengo los textos <span>−15 % del paquete</span></label>
+          </fieldset>
+
+          <div class="calculadora__total" aria-live="polite">
+            <p>Valor aproximado</p>
+            <p class="calculadora__valor" id="total">$700.000</p>
+            <a href="index.html#contacto" class="boton">Cuéntame tu proyecto</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== NO INCLUIDO Y PAGO ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>Lo que se paga aparte</h3>
+            <ul class="lista">
+              <li><strong>Dominio y hosting:</strong> tu dirección web (como tunegocio.com) y el espacio donde vive el sitio. Se pagan cada año directamente al proveedor; te ayudo a elegirlos y configurarlos.</li>
+              <li><strong>Fotografías profesionales</strong> y publicidad pagada en redes o Google.</li>
+              <li><strong>Funciones avanzadas</strong>, como pagos en línea o áreas privadas: se cotizan según el proyecto.</li>
+            </ul>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Cómo es el pago (contratación directa)</h3>
+            <ul class="lista">
+              <li><strong>50 %</strong> al iniciar el proyecto.</li>
+              <li><strong>50 %</strong> al entregar, cuando el sitio esté listo y lo hayas revisado.</li>
+              <li>Incluye <strong>2 rondas de ajustes</strong>. Los cambios adicionales se cobran por hora.</li>
+            </ul>
+          </article>
+          <article class="modulo aparecer">
+            <h3>¿Me encontraste en Workana?</h3>
+            <ul class="lista">
+              <li>Si me contratas a través de <strong>Workana</strong>, el pago se hace por la plataforma, con su garantía, y se rige por sus condiciones.</li>
+              <li>El valor y el alcance se acuerdan en la propuesta que te envío allí, y toda la comunicación sigue por Workana.</li>
+              <li>Los precios de esta página son para proyectos contratados directamente conmigo.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PREGUNTAS FRECUENTES ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Preguntas frecuentes</p>
+        <h2>Lo que más me preguntan</h2>
+        <div class="preguntas">
+          <details>
+            <summary>¿Por qué los precios dicen "desde"?</summary>
+            <p>Porque cada proyecto es distinto. El precio "desde" es el valor del paquete básico; si necesitas más páginas o funciones, el valor sube según los extras.</p>
+          </details>
+          <details>
+            <summary>¿Puedo actualizar el sitio yo misma o yo mismo?</summary>
+            <p>Sí. Al entregar te explico cómo cambiar textos, imágenes y precios, sin tecnicismos.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si después quiero cambios?</summary>
+            <p>Los ajustes durante el proyecto están incluidos (2 rondas). Después de la entrega puedes contratar el plan de mantenimiento o pedir cambios puntuales por hora.</p>
+          </details>
+          <details>
+            <summary>¿Necesito tener todo listo antes de empezar?</summary>
+            <p>No. Si no tienes textos, logo o fotos, lo conversamos y vemos qué puedo hacer yo y qué puedes ir preparando tú.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CIERRE ========== -->
+    <section class="seccion seccion--clara cierre">
+      <div class="contenedor">
+        <h2>¿Tienes dudas sobre el precio de tu proyecto?</h2>
+        <p>Escríbeme y te preparo una propuesta clara, sin compromiso.</p>
+        <div class="inicio__botones">
+          <a href="index.html#contacto" class="boton">Cuéntame tu proyecto</a>
+          <a href="index.html#portafolio" class="boton boton--borde">Ver portafolio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="img/techagora-logo-horizontal-blanco.svg" alt="TECHAGORA" width="170" height="49"><span class="pie__autora">Natalia Rincón</span>
+      <p>© <span id="anio">2026</span> TECHAGORA · Tecnología que piensa en las personas · Zipaquirá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Calculadora de presupuesto: suma el paquete y los extras, y resta el descuento por textos
+    const formCalc = document.getElementById("calculadora-form");
+    const totalCalc = document.getElementById("total");
+
+    const pesos = (valor) => "$" + Math.round(valor).toLocaleString("es-CO");
+
+    function calcular() {
+      const paquete = formCalc.querySelector('input[name="paquete"]:checked');
+      let base = Number(paquete.dataset.precio);
+      let total = base;
+
+      // Extras de casilla
+      formCalc.querySelectorAll('input[type="checkbox"][data-precio]:checked').forEach((extra) => {
+        total += Number(extra.dataset.precio);
+      });
+
+      // Extras por cantidad
+      formCalc.querySelectorAll('input[type="number"]').forEach((campo) => {
+        const cantidad = Math.max(0, Number(campo.value) || 0);
+        total += cantidad * Number(campo.dataset.precio);
+      });
+
+      // Descuento si el cliente trae sus textos
+      const textos = document.getElementById("tengo-textos");
+      if (textos.checked) total -= base * Number(textos.dataset.descuento);
+
+      totalCalc.textContent = pesos(total);
+    }
+
+    formCalc.addEventListener("input", calcular);
+    formCalc.addEventListener("submit", (e) => e.preventDefault());
+    calcular();
+  </script>
+</body>
+</html>
