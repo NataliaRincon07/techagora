@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
+  <style>
+    /* Enlaces a ejemplos dentro de los paquetes */
+    .paquete__ejemplos { margin: 0; font-size: .9rem; font-weight: 600; }
+    .paquete__ejemplos a { color: var(--azul); }
+  </style>
 </head>
 <body>
 
@@ -75,6 +80,7 @@
               <li>Redacción de los textos</li>
             </ul>
             <p class="paquete__tiempo">Entrega: 1 a 2 semanas</p>
+            <p class="paquete__ejemplos">Ejemplo: <a href="proyectos/nudito-amigurumis.html">Nudito</a></p>
           </article>
 
           <article class="paquete aparecer">
@@ -106,7 +112,7 @@
               <li>Capacitación para que lo actualices</li>
             </ul>
             <p class="paquete__tiempo">Entrega: 3 a 4 semanas</p>
-            <a href="proyectos/patas-firmes.html" class="ver-mas">Ver un ejemplo <span aria-hidden="true">→</span></a>
+            <p class="paquete__ejemplos">Ejemplos: <a href="proyectos/patas-firmes.html">Patas Firmes</a> · <a href="proyectos/cafe-malva.html">Café Malva</a></p>
           </article>
 
           <article class="paquete aparecer">
@@ -170,16 +176,19 @@
           <article class="funcion aparecer"><h4>Barra de lectura</h4><p>Una barra que avanza mientras se lee un artículo del blog.</p><span class="funcion__precio">$50.000</span></article>
           <article class="funcion aparecer"><h4>Cifras animadas</h4><p>Números que cuentan solos, como "500 clientes felices".</p><span class="funcion__precio">$60.000</span></article>
           <article class="funcion aparecer"><h4>Aviso "Abierto ahora"</h4><p>Muestra si tu negocio está abierto según la hora del día.</p><span class="funcion__precio">$80.000</span></article>
+          <article class="funcion aparecer"><h4>Filtros por categoría</h4><p>Productos o servicios que se filtran con un clic, como el catálogo de Nudito.</p><span class="funcion__precio">$80.000</span></article>
+          <article class="funcion aparecer"><h4>Pedido con el producto escrito</h4><p>Un botón que lleva el producto elegido al formulario o a WhatsApp, listo para enviar.</p><span class="funcion__precio">$80.000</span></article>
         </div>
 
         <h3 class="nivel">Funciones especiales</h3>
         <div class="funciones">
-          <article class="funcion funcion--especial aparecer"><h4>Elementos animados de tu marca</h4><p>Figuras que se mueven por el sitio, como las huellitas de Patas Firmes.</p><span class="funcion__precio">$150.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Elementos animados de tu marca</h4><p>Figuras que se mueven por el sitio, como las huellitas de Patas Firmes o la taza que se llena de Café Malva.</p><span class="funcion__precio">$150.000</span></article>
           <article class="funcion funcion--especial aparecer"><h4>Cursor personalizado</h4><p>El puntero del mouse con la forma de tu marca.</p><span class="funcion__precio">$80.000</span></article>
           <article class="funcion funcion--especial aparecer"><h4>Efecto sorpresa al enviar</h4><p>Una animación al enviar un formulario, como la lluvia de huellas.</p><span class="funcion__precio">$100.000</span></article>
-          <article class="funcion funcion--especial aparecer"><h4>Menú digital con código QR</h4><p>Tu carta por categorías, para abrir desde el celular en la mesa.</p><span class="funcion__precio">$200.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Menú digital con código QR</h4><p>Tu carta con fotos, ingredientes y precios, para abrir desde el celular en la mesa.</p><span class="funcion__precio">$200.000</span></article>
           <article class="funcion funcion--especial aparecer"><h4>Calendario de eventos</h4><p>Fechas de clases, actividades o eventos fáciles de actualizar.</p><span class="funcion__precio">$150.000</span></article>
           <article class="funcion funcion--especial aparecer"><h4>Modo oscuro</h4><p>Un botón para ver el sitio en colores oscuros.</p><span class="funcion__precio">$120.000</span></article>
+          <article class="funcion funcion--especial aparecer"><h4>Precio en vivo</h4><p>El cliente elige tamaño, sabor o extras y el precio total se calcula al instante, como en Café Malva.</p><span class="funcion__precio">$200.000</span></article>
         </div>
 
         <h3 class="nivel">Funciones avanzadas</h3>
@@ -234,7 +243,7 @@
         <h2>¿Cuánto costaría un sitio como los de mi portafolio?</h2>
         <p class="intro">Así se calcula el precio de proyectos que ya hice, con los mismos valores de esta página.</p>
 
-        <!-- Ejemplo 1: Patas Firmes -->
+        <!-- Ejemplo: Patas Firmes -->
         <h3 class="nivel">Patas Firmes · Sitio para negocio en WordPress</h3>
         <div class="ejemplo aparecer">
           <div class="ejemplo__columna">
@@ -265,7 +274,62 @@
         </div>
         <p class="nota"><a href="proyectos/patas-firmes.html">Conoce el proyecto Patas Firmes</a></p>
 
-        <!-- Ejemplo 2: TECHAGORA -->
+        <!-- Ejemplo: Café Malva -->
+        <h3 class="nivel">Café Malva · Sitio para negocio con menú digital</h3>
+        <div class="ejemplo aparecer">
+          <div class="ejemplo__columna">
+            <h4>Completo, tal como está</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Sitio para negocio</span><span>$1.500.000</span></li>
+              <li><span>Menú digital</span><span>$200.000</span></li>
+              <li><span>Precio en vivo</span><span>$200.000</span></li>
+              <li><span>Pedido por WhatsApp con el producto escrito</span><span>$80.000</span></li>
+              <li><span>Taza que se llena, vapor y latte art</span><span>$150.000</span></li>
+              <li><span>Granos que siguen el mouse</span><span>$80.000</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$2.210.000</span></li>
+            </ul>
+          </div>
+          <div class="ejemplo__columna ejemplo__columna--ahorro">
+            <h4>Versión más económica</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Sitio para negocio</span><span>$1.500.000</span></li>
+              <li><span>Tú traes los textos (−15 %)</span><span>−$225.000</span></li>
+              <li><span>Menú digital</span><span>$200.000</span></li>
+              <li><span>Pedido por WhatsApp con el producto escrito</span><span>$80.000</span></li>
+              <li><span>Sin precio en vivo ni animaciones especiales</span><span>$0</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$1.555.000</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="nota"><a href="proyectos/cafe-malva.html">Conoce el proyecto Café Malva</a></p>
+
+        <!-- Ejemplo: Nudito -->
+        <h3 class="nivel">Nudito · Landing page para un emprendimiento</h3>
+        <div class="ejemplo aparecer">
+          <div class="ejemplo__columna">
+            <h4>Completo, tal como está</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Landing page</span><span>$700.000</span></li>
+              <li><span>Logo e identidad</span><span>$300.000</span></li>
+              <li><span>Filtros por categoría</span><span>$80.000</span></li>
+              <li><span>Botón "Lo quiero" con el producto escrito</span><span>$80.000</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$1.160.000</span></li>
+            </ul>
+          </div>
+          <div class="ejemplo__columna ejemplo__columna--ahorro">
+            <h4>Versión más económica</h4>
+            <ul class="ejemplo__lista">
+              <li><span>Landing page</span><span>$700.000</span></li>
+              <li><span>Tú traes los textos (−15 %)</span><span>−$105.000</span></li>
+              <li><span>Ya tienes logo</span><span>$0</span></li>
+              <li><span>Filtros por categoría</span><span>$80.000</span></li>
+              <li class="ejemplo__total"><span>Total</span><span>$675.000</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="nota"><a href="proyectos/nudito-amigurumis.html">Conoce el proyecto Nudito</a></p>
+
+        <!-- Ejemplo: TECHAGORA -->
         <h3 class="nivel">TECHAGORA · Sitio de marca hecho con código propio</h3>
         <div class="ejemplo aparecer">
           <div class="ejemplo__columna">
@@ -292,7 +356,7 @@
         </div>
         <p class="nota"><a href="proyectos/techagora.html">Conoce cómo se hizo TECHAGORA</a></p>
 
-        <!-- Ejemplo 3: SOMAF -->
+        <!-- Ejemplo: SOMAF -->
         <h3 class="nivel">SOMAF · Aplicación web a la medida</h3>
         <div class="ejemplo-cotiza aparecer">
           <div>
@@ -307,7 +371,7 @@
           <a href="proyectos/somaf.html" class="boton boton--borde">Conoce SOMAF</a>
         </div>
 
-        <p class="nota">Pronto: más ejemplos, como Café Malva y los nuevos proyectos que vaya creando.</p>
+        <p class="nota">A medida que cree nuevos proyectos, los iré sumando aquí como ejemplos.</p>
       </div>
     </section>
 
@@ -349,12 +413,15 @@
             <label class="opcion"><input type="checkbox" data-precio="50000"> Barra de lectura <span>$50.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="60000"> Cifras animadas <span>$60.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="80000"> Aviso "Abierto ahora" <span>$80.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="80000"> Filtros por categoría <span>$80.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="80000"> Pedido con el producto escrito <span>$80.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="150000"> Elementos animados de tu marca <span>$150.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="80000"> Cursor personalizado <span>$80.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="100000"> Efecto sorpresa al enviar <span>$100.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="200000"> Menú digital con código QR <span>$200.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="150000"> Calendario de eventos <span>$150.000</span></label>
             <label class="opcion"><input type="checkbox" data-precio="120000"> Modo oscuro <span>$120.000</span></label>
+            <label class="opcion"><input type="checkbox" data-precio="200000"> Precio en vivo <span>$200.000</span></label>
           </fieldset>
 
           <fieldset>

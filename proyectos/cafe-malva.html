@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Café Malva · Proyecto · TECHAGORA</title>
-  <meta name="description" content="Café Malva: sitio web demostrativo para un café en Zipaquirá, en construcción.">
+  <meta name="description" content="Café Malva: sitio demostrativo para una cafetería artesanal, con menú digital, precio en vivo y pedidos por WhatsApp. WordPress con tema propio.">
   <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +13,6 @@
 </head>
 <body>
 
-  <!-- ========== ENCABEZADO (enlaces hacia la página principal) ========== -->
   <header class="encabezado" id="encabezado">
     <div class="contenedor encabezado__fila">
       <a href="../index.html" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
@@ -26,7 +25,8 @@
         <a href="../index.html#sobre">Sobre TECHAGORA</a>
         <a href="../index.html#servicios">Servicios</a>
         <a href="../index.html#portafolio">Portafolio</a>
-        <a href="../index.html#como-trabajo">Cómo trabajo</a> <a href="../precios.html">Precios</a>
+        <a href="../index.html#como-trabajo">Cómo trabajo</a>
+        <a href="../precios.html">Precios</a>
         <a href="../index.html#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
       </nav>
     </div>
@@ -43,29 +43,25 @@
 
         <div class="proyecto-cabecera__grid">
           <div>
-            <span class="insignia insignia--malva">En construcción</span>
+            <span class="insignia insignia--malva">Proyecto demostrativo</span>
             <h1>Café Malva</h1>
-            <p class="proyecto-cabecera__sub">Café · Zipaquirá · Proyecto demostrativo</p>
-            <!-- CAMBIAR: ajusta la frase y la descripción a lo que muestra tu sitio -->
-            <p class="frase frase--malva">Un lugar para quedarse un rato más.</p>
+            <p class="proyecto-cabecera__sub">Cafetería artesanal · Zipaquirá</p>
+            <p class="frase frase--malva">Café de origen, hecho con calma.</p>
             <p>
-              Un sitio para un café de Zipaquirá que muestra su carta, su ambiente y la forma más
-              fácil de visitarlo. Está hecho en WordPress, pero con diseño y código propios, sin plantillas.
+              Un sitio para una cafetería artesanal con un menú digital completo: cada producto
+              muestra sus ingredientes, se puede personalizar y calcula el precio al instante.
+              El pedido se envía por WhatsApp, ya escrito.
             </p>
             <dl class="datos">
               <div><dt>Tipo</dt><dd>Sitio web para negocio</dd></div>
-              <div><dt>Herramientas</dt><dd>WordPress · Código propio</dd></div>
-              <div><dt>Estado</dt><dd>En construcción</dd></div>
+              <div><dt>Hecho con</dt><dd>WordPress con tema propio</dd></div>
+              <div><dt>Destacado</dt><dd>Menú con precio en vivo</dd></div>
             </dl>
             <div class="inicio__botones">
-              <!-- CAMBIAR: enlace de GitHub Pages cuando lo publiques -->
-              <a href="#" class="boton" data-pendiente>Visitar el sitio</a>
+              <a href="https://nataliarincon07.github.io/cafe-malva/" class="boton" target="_blank" rel="noopener">Visitar el sitio ↗</a>
             </div>
           </div>
-          <!-- CAMBIAR: reemplaza el div por <img class="proyecto-cabecera__portada" src="../img/proyectos/cafe-malva/inicio.jpg" alt="Página de inicio de Café Malva"> -->
-          <div class="proyecto-cabecera__portada proyecto__imagen proyecto__imagen--malva" style="aspect-ratio:16/10">
-            <span>☕ Café Malva</span>
-          </div>
+          <img class="proyecto-cabecera__portada" src="../img/proyectos/cafe-malva/inicio.png" alt="Página de inicio de Café Malva">
         </div>
       </div>
     </section>
@@ -74,55 +70,147 @@
     <section class="seccion">
       <div class="contenedor">
         <p class="etiqueta">El reto</p>
-        <h2>Llevar el ambiente del café a la pantalla</h2>
+        <h2>Un menú que se pueda pedir, no solo mirar</h2>
         <div class="bloque">
           <p>
-            Muchos cafés de la región solo están en redes sociales, donde la carta, los horarios y la
-            ubicación se pierden entre publicaciones. Café Malva busca reunir todo eso en un solo lugar,
-            con un estilo cálido que invite a visitarlo.
+            Muchos cafés de la región solo tienen su carta en redes sociales o en una foto. Café Malva
+            necesitaba un menú claro y bonito, donde el cliente pudiera ver qué lleva cada bebida,
+            elegir tamaño y tipo de leche, conocer el precio final y hacer su pedido sin llamar.
+          </p>
+          <p>
+            Además, el dueño debía poder cambiar productos, precios y fotos por su cuenta. Por eso
+            el sitio está hecho en WordPress, pero con un <strong>tema propio escrito a mano</strong>,
+            sin plantillas ni constructores: el diseño y la lógica son código propio, y la
+            administración es tan sencilla como llenar un formulario.
           </p>
         </div>
       </div>
     </section>
 
     <!-- ========== LO QUE INCLUYE ========== -->
-    <!-- CAMBIAR: revisa estas tarjetas y deja solo lo que de verdad tiene tu sitio -->
     <section class="seccion seccion--clara">
       <div class="contenedor">
         <p class="etiqueta">Lo que incluye</p>
         <h2>Páginas y funciones</h2>
         <div class="modulos">
           <article class="modulo modulo--malva aparecer">
-            <h3>Carta digital</h3>
-            <p>Bebidas, comidas y postres organizados por categorías, con sus precios.</p>
+            <h3>Menú con filtros</h3>
+            <p>11 productos con foto, organizados en cafés calientes, fríos, panadería y sin lácteos, sin recargar la página.</p>
           </article>
           <article class="modulo modulo--malva aparecer">
-            <h3>Galería</h3>
-            <p>Fotos de los platos y del lugar para conocer el ambiente antes de llegar.</p>
+            <h3>Precio en vivo</h3>
+            <p>Cada producto tiene su ficha con ingredientes y opciones de tamaño, leche y extras. El precio total cambia al elegir.</p>
+          </article>
+          <article class="modulo modulo--malva aparecer">
+            <h3>Pedido por WhatsApp</h3>
+            <p>Un botón envía el pedido ya escrito, con las opciones elegidas, y sugiere productos que "van bien con".</p>
+          </article>
+          <article class="modulo modulo--malva aparecer">
+            <h3>Fácil de administrar</h3>
+            <p>Productos, precios, horarios, dirección y fotos se cambian desde el panel de WordPress, sin tocar código.</p>
           </article>
           <article class="modulo modulo--malva aparecer">
             <h3>Visítanos</h3>
-            <p>Ubicación, mapa y horarios de atención.</p>
+            <p>Dirección, horario, mapa de Google y botón de WhatsApp para que llegar sea sencillo.</p>
+          </article>
+          <article class="modulo modulo--malva aparecer">
+            <h3>Pensado para el celular</h3>
+            <p>Menú desplegable en pantallas pequeñas, página de error propia y vista previa al compartir el enlace.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ========== GALERÍA ========== -->
+    <!-- ========== DETALLES ========== -->
     <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Detalles</p>
+        <h2>Lo que lo hace memorable</h2>
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>Granos que siguen el mouse</h3>
+            <p>Un rastro de granos de café acompaña el cursor; uno de cada siete sale violeta.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Una taza que se llena</h3>
+            <p>Mientras bajas por la página, una taza se va llenando. Al llenarse le sale vapor y, al tocarla, vuelve arriba.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Latte art y vapor</h3>
+            <p>En la portada se dibuja solo un corazón de latte art, y las bebidas calientes tienen vapor.</p>
+          </article>
+        </div>
+        <p class="nota">Todas las animaciones respetan la opción "reducir movimiento" del equipo: el contenido se ve igual, pero quieto.</p>
+      </div>
+    </section>
+
+    <!-- ========== GALERÍA ========== -->
+    <section class="seccion seccion--clara">
       <div class="contenedor">
         <p class="etiqueta">Así se ve</p>
         <h2>Recorrido por el sitio</h2>
-        <!-- CAMBIAR: guarda las capturas en img/proyectos/cafe-malva/ y reemplaza cada div.marcador por:
-             <button type="button" data-visor><img src="../img/proyectos/cafe-malva/NOMBRE.jpg" alt="DESCRIPCIÓN" loading="lazy"></button> -->
+        <p class="intro">Haz clic en una imagen para verla en grande.</p>
         <div class="galeria galeria--destacada">
-          <figure><div class="marcador">Captura: página de inicio</div><figcaption>Página de inicio.</figcaption></figure>
-          <figure><div class="marcador">Captura: carta</div><figcaption>Carta digital.</figcaption></figure>
-          <figure><div class="marcador">Captura: galería</div><figcaption>Galería del lugar.</figcaption></figure>
-          <figure><div class="marcador">Captura: ubicación y horarios</div><figcaption>Ubicación y horarios.</figcaption></figure>
-          <figure><div class="marcador">Captura: detalle de diseño</div><figcaption>Un detalle del diseño.</figcaption></figure>
-          <figure><div class="marcador">Captura: versión celular</div><figcaption>Vista en el celular.</figcaption></figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/inicio.png" alt="Portada de Café Malva" loading="lazy"></button>
+            <figcaption>Portada: el latte de lavanda en arco y su sello violeta.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/menu.png" alt="Menú de Café Malva" loading="lazy"></button>
+            <figcaption>El menú con todos los productos.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/filtro.png" alt="Menú filtrado por categoría" loading="lazy"></button>
+            <figcaption>Filtros por categoría, sin recargar la página.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/historia.png" alt="Sección Tostado en pequeños lotes" loading="lazy"></button>
+            <figcaption>La historia del café, con cifras y fotos.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/visitanos.png" alt="Sección Visítanos con horario y mapa" loading="lazy"></button>
+            <figcaption>Visítanos: dirección, horario y mapa.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/detalles.png" alt="Granos de café siguiendo el cursor" loading="lazy"></button>
+            <figcaption>El rastro de granos de café y la taza que se llena.</figcaption>
+          </figure>
         </div>
+
+        <h3 class="subtitulo">En el celular</h3>
+        <div class="galeria galeria--movil">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/cafe-malva/celular.png" alt="Café Malva en el celular" loading="lazy"></button>
+            <figcaption>Vista en el celular.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TECNOLOGÍAS ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo está hecho</p>
+        <h2>Tecnologías</h2>
+        <div class="tecnologias">
+          <div class="tecnologia aparecer">
+            <h3>WordPress</h3>
+            <p>Tema propio, con un tipo de contenido "Producto" y campos para precio, ingredientes y opciones.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>PHP</h3>
+            <p>Plantillas del tema: portada, menú, ficha de producto, página 404, encabezado y pie.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>CSS y JavaScript</h3>
+            <p>Diseño adaptable, filtros, precio en vivo, pedido por WhatsApp y animaciones.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>Publicación</h3>
+            <p>Copia estática con Simply Static, publicada en GitHub Pages con GitHub Desktop.</p>
+          </div>
+        </div>
+        <p class="nota">Sitio de demostración: el número de WhatsApp, la dirección y los precios son de ejemplo. Fotos de Pexels y Unsplash.</p>
       </div>
     </section>
 
@@ -133,7 +221,7 @@
         <p>Conversemos sobre tu idea y creemos un sitio que hable por ti.</p>
         <div class="inicio__botones">
           <a href="../index.html#contacto" class="boton">Cuéntame tu proyecto</a>
-          <a href="../index.html#portafolio" class="boton boton--borde">Volver al portafolio</a>
+          <a href="../precios.html" class="boton boton--borde">Ver precios</a>
         </div>
       </div>
     </section>

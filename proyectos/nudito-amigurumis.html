@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nudito Amigurumis · Proyecto · TECHAGORA</title>
+  <meta name="description" content="Nudito: landing page para una tienda de amigurumis, con catálogo filtrable y pedidos con el producto ya escrito. Hecha con HTML, CSS y JavaScript.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="../index.html" class="encabezado__logo" aria-label="TECHAGORA, ir al inicio">
+        <img src="../img/techagora-logo-horizontal.svg" alt="TECHAGORA" width="190" height="55">
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menú principal">
+        <a href="../index.html#sobre">Sobre TECHAGORA</a>
+        <a href="../index.html#servicios">Servicios</a>
+        <a href="../index.html#portafolio">Portafolio</a>
+        <a href="../index.html#como-trabajo">Cómo trabajo</a>
+        <a href="../precios.html">Precios</a>
+        <a href="../index.html#contacto" class="boton boton--pequeno">Cuéntame tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== CABECERA DEL PROYECTO ========== -->
+    <section class="proyecto-cabecera">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta">
+          <a href="../index.html">Inicio</a> / <a href="../index.html#portafolio">Portafolio</a> / Nudito
+        </nav>
+
+        <div class="proyecto-cabecera__grid">
+          <div>
+            <span class="insignia insignia--azul">Proyecto demostrativo</span>
+            <h1>Nudito · Amigurumis</h1>
+            <p class="proyecto-cabecera__sub">Tienda de amigurumis · Zipaquirá</p>
+            <p class="frase">Amigurumis tejidos con paciencia y mucho cariño.</p>
+            <p>
+              Una landing page para una tienda de muñecos tejidos a mano: muestra el catálogo con
+              precios, explica cómo pedir uno por encargo y lleva al cliente directo al formulario
+              con el producto que eligió ya escrito.
+            </p>
+            <dl class="datos">
+              <div><dt>Tipo</dt><dd>Landing page</dd></div>
+              <div><dt>Hecho con</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Destacado</dt><dd>Catálogo con filtros</dd></div>
+            </dl>
+            <div class="inicio__botones">
+              <a href="https://nataliarincon07.github.io/nudito-amigurumis/" class="boton" target="_blank" rel="noopener">Visitar el sitio ↗</a>
+            </div>
+          </div>
+          <img class="proyecto-cabecera__portada" src="../img/proyectos/nudito/inicio.png" alt="Página de inicio de Nudito">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EL RETO ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">El reto</p>
+        <h2>Una vitrina sencilla para vender por encargo</h2>
+        <div class="bloque">
+          <p>
+            Quien teje amigurumis suele mostrar su trabajo en redes sociales, donde las fotos se
+            pierden y los precios hay que preguntarlos uno por uno. Nudito necesitaba una sola página,
+            cálida y fácil de recorrer, con todo el catálogo a la vista y un camino claro para pedir.
+          </p>
+          <p>
+            Es un ejemplo de <strong>landing page</strong>: una página con varias secciones, rápida
+            y económica, ideal para emprendimientos que están empezando.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LO QUE INCLUYE ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Lo que incluye</p>
+        <h2>Secciones y funciones</h2>
+        <div class="modulos">
+          <article class="modulo aparecer">
+            <h3>Catálogo con filtros</h3>
+            <p>8 productos con foto y precio, que se filtran por muñecos, para bebés y llaveros sin recargar la página.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Botón "Lo quiero"</h3>
+            <p>Lleva al formulario de contacto con el nombre del producto ya escrito, para pedir en segundos.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Pedidos por encargo</h3>
+            <p>Tres pasos claros: cuéntanos tu idea, recibe un boceto y precio, y recibe tu amigurumi en 1 a 2 semanas.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Confianza desde el inicio</h3>
+            <p>Una barra con lo que distingue a la tienda: tejido a mano, algodón hipoalergénico y envíos a toda Colombia.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Identidad propia</h3>
+            <p>Logo de ovillo, colores crema, rosa, salvia y mostaza, y tipografías redondeadas que se sienten suaves.</p>
+          </article>
+          <article class="modulo aparecer">
+            <h3>Pensada para el celular</h3>
+            <p>Encabezado fijo y menú desplegable en pantallas pequeñas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALERÍA ========== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta">Así se ve</p>
+        <h2>Recorrido por el sitio</h2>
+        <p class="intro">Haz clic en una imagen para verla en grande.</p>
+        <div class="galeria">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/nudito/inicio.png" alt="Inicio de Nudito" loading="lazy"></button>
+            <figcaption>Inicio con el osito en forma de arco.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/nudito/catalogo.png" alt="Catálogo de amigurumis" loading="lazy"></button>
+            <figcaption>El catálogo completo con precios.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/nudito/filtro.png" alt="Catálogo filtrado" loading="lazy"></button>
+            <figcaption>Filtros por categoría.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/nudito/encargo.png" alt="Sección Por encargo" loading="lazy"></button>
+            <figcaption>Los tres pasos para pedir por encargo.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/nudito/contacto.png" alt="Formulario con el producto ya escrito" loading="lazy"></button>
+            <figcaption>El formulario con el producto ya escrito después de "Lo quiero".</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="subtitulo">En el celular</h3>
+        <div class="galeria galeria--movil">
+          <figure>
+            <button type="button" data-visor><img src="../img/proyectos/nudito/movil.png" alt="Nudito en el celular" loading="lazy"></button>
+            <figcaption>Vista en el celular.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TECNOLOGÍAS ========== -->
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo está hecho</p>
+        <h2>Tecnologías</h2>
+        <div class="tecnologias">
+          <div class="tecnologia aparecer">
+            <h3>HTML</h3>
+            <p>Una sola página con secciones: inicio, catálogo, por encargo y contacto.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>CSS</h3>
+            <p>Diseño adaptable, catálogo en cuadrícula y paleta cálida propia.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>JavaScript</h3>
+            <p>Filtros del catálogo, botón "Lo quiero" y menú del celular.</p>
+          </div>
+          <div class="tecnologia aparecer">
+            <h3>Publicación</h3>
+            <p>GitHub Pages, con cambios desde VS Code y Git.</p>
+          </div>
+        </div>
+        <p class="nota">Sitio de demostración: los datos de contacto son ficticios y el formulario no envía mensajes.</p>
+      </div>
+    </section>
+
+    <!-- ========== CIERRE ========== -->
+    <section class="seccion cierre">
+      <div class="contenedor">
+        <h2>¿Tu emprendimiento podría ser el siguiente?</h2>
+        <p>Una landing page es la forma más rápida y económica de empezar en internet.</p>
+        <div class="inicio__botones">
+          <a href="../index.html#contacto" class="boton">Cuéntame tu proyecto</a>
+          <a href="../precios.html" class="boton boton--borde">Ver precios</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="../img/techagora-logo-horizontal-blanco.svg" alt="TECHAGORA" width="170" height="49"><span class="pie__autora">Natalia Rincón</span>
+      <p>© <span id="anio">2026</span> TECHAGORA · Tecnología que piensa en las personas · Zipaquirá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
