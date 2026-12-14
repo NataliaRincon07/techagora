@@ -728,3 +728,13 @@ a.proyecto:hover .ver-mas span, a.ver-mas:hover span { transform: translateX(5px
 }
 .ejemplo-cotiza div { flex: 1 1 420px; }
 .ejemplo-cotiza p:last-child { margin-bottom: 0; }
+
+/* ---------- PRODUCTOS DIGITALES ---------- */
+.productos { grid-template-columns: repeat(2, 1fr); max-width: 860px; }
+.proyecto__imagen--producto { background: #F4EEF0; }
+.proyecto__imagen--producto img { object-fit: contain; object-position: center; }
+.producto__precio {
+  font-family: var(--titulos); font-weight: 700; font-size: 1.3rem !important;
+  color: var(--pizarra); margin: .2rem 0 .8rem;
+}
+@media (max-width: 640px) { .productos { grid-template-columns: 1fr; } }
